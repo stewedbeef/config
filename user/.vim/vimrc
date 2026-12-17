@@ -1,5 +1,5 @@
 syntax on
-set background=dark
+"set background=dark
 
 " Uncomment the following to have Vim jump to the last position when
 " reopening a file
@@ -21,7 +21,11 @@ if filereadable("/etc/vim/vimrc.local")
   source /etc/vim/vimrc.local
 endif
 
-:set textwidth=80
-:set tabstop=4 shiftwidth=4
-:nmap Y y$
-:set scrolloff=2
+" Defaults can be found by running `:help 'viminfo'`
+set viminfo='1,<50,s10,h,f0
+
+set textwidth=80
+set tabstop=4 shiftwidth=4
+set expandtab
+nmap Y y$
+set scrolloff=2
